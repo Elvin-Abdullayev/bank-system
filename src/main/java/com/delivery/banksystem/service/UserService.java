@@ -1,6 +1,6 @@
 package com.delivery.banksystem.service;
 
-import com.delivery.banksystem.model.UserModel;
+import com.delivery.banksystem.model.UserEntity;
 import com.delivery.banksystem.repository.UserRepository;
 import org.springframework.stereotype.Service;
 
@@ -12,10 +12,10 @@ public class UserService {
     public UserService(UserRepository userRepository) {
         this.userRepository = userRepository;
     }
-    public List<UserModel> getUserModel(){
+    public List<UserEntity> getUserModel(){
         return userRepository.findAll();
     }
-    public UserModel createUserModel(UserModel userModel){
+    public UserEntity createUserModel(UserEntity userModel){
         return userRepository.save(userModel);
     }
 }

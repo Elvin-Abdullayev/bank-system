@@ -10,7 +10,7 @@ import lombok.*;
 @NoArgsConstructor
 @AllArgsConstructor
 @Table(name = "users")
-public class UserModel {
+public class UserEntity {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "user_id")
@@ -25,6 +25,6 @@ public class UserModel {
     @Column(name = "user_surname",nullable = false,length = 20)
     private String userSurname;
 
-    @Column(name = "user_infoWork",nullable = false,length = 50)
+    @Column(name = "user_info_work",nullable = false,length = 50)
     private String userInfoWork;
 }
