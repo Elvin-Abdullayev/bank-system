@@ -1,4 +1,4 @@
-package com.delivery.banksystem;
+package com.bankSystem.banksystem;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

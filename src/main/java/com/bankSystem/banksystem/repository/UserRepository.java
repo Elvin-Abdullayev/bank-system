@@ -1,7 +1,7 @@
-package com.delivery.banksystem.repository;
+package com.bankSystem.banksystem.repository;
 
 
-import com.delivery.banksystem.model.UserEntity;
+import com.bankSystem.banksystem.model.UserEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

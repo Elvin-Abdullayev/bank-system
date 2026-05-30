@@ -1,4 +1,4 @@
-package com.delivery.banksystem.model;
+package com.bankSystem.banksystem.model;
 
 import jakarta.persistence.*;
 import lombok.*;

@@ -1,4 +1,4 @@
-package com.delivery.banksystem;
+package com.bankSystem.banksystem;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
